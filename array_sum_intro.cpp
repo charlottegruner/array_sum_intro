@@ -47,7 +47,7 @@ int main(void){
 
     #pragma omp parallel for
     
-    for (int j = 0; j < N; j++) {
+    for (long long int j = 0; j < N; j++) {
         sum += array[j]; //each thread computes a local sum
     }
 
